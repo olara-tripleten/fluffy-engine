@@ -1,1 +1,3 @@
-console.log("Hello from the main branch!");
+document.querySelector('h1').addEventListener('click', () => {
+    alert('You clicked the heading!');
+});
